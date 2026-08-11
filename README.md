@@ -1,1 +1,2 @@
-# MINI-PROJECT-EXCEL-AND-POWER-BI- here i am using a sales and  e-commerce data set
+# MINI-PROJECT-EXCEL-AND-POWER-BI- 
+Here i am using a sales and  e-commerce data set
